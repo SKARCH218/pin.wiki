@@ -14,7 +14,7 @@ pip install rpi-arduino-pin
 ### 2. 아두이노 스케치 업로드
 `Ard` 클래스를 사용하려면, 함께 제공되는 아두이노 스케치를 대상 아두이노 보드에 업로드해야 합니다. 이 스케치는 파이썬으로부터 시리얼 명령을 받아 처리하는 역할을 합니다.
 
-- **스케치 파일:** `Ard_ino/ard.ino`
+- **스케치 파일:** [Ard_ino/ard.ino](https://github.com/SKARCH218/pin/blob/main/Ard_ino/ard.ino)
 
 ---
 
