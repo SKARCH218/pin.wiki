@@ -8,7 +8,7 @@
 먼저, 필요한 파이썬 라이브러리를 설치해야 합니다.
 
 ```bash
-pip install lgpio pyserial
+pip install rpi-arduino-pin
 ```
 
 ### 2. 아두이노 스케치 업로드
